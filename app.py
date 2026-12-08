@@ -258,4 +258,3 @@ st.caption(
     "Developed using TensorFlow, MobileNetV2, "
     "Streamlit and Grad-CAM."
 )
-
